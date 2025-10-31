@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "28971723928",
+    "project_id": "solvehub-1ec2c",
+    "storage_bucket": "solvehub-1ec2c.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:28971723928:android:6752e85de3e2cedb88f4ed",
+        "android_client_info": {
+          "package_name": "com.example.my_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDFYANW-g03f1VXfwXuU-xzG7twKpJEv98"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

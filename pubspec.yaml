@@ -1,0 +1,49 @@
+name: my_app
+description: "A new Flutter project."
+publish_to: 'none' # Private package
+
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.7.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # Firebase core services
+  firebase_core: ^2.32.0
+  firebase_auth: ^4.20.0
+  cloud_firestore: ^4.17.5
+  firebase_storage: ^11.7.7
+
+  # UI and Fonts
+  google_fonts: ^6.3.0
+  cupertino_icons: ^1.0.8
+
+  # File and media picking
+  image_picker: ^1.2.0
+  file_picker: ^8.0.3
+  intl: ^0.19.0
+  url_launcher: ^6.3.0 # To open attachments in browser or default app
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+flutter:
+  uses-material-design: true
+
+  # Optional assets folder
+  # assets:
+  #   - assets/images/
+  #   - assets/fonts/
+
+  # Optional custom fonts
+  # fonts:
+  #   - family: Poppins
+  #     fonts:
+  #       - asset: fonts/Poppins-Regular.ttf
+  #       - asset: fonts/Poppins-Bold.ttf
+  #         weight: 700
